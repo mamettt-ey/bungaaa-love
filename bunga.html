@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Untuk Bungaa (Gwen)</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(to right, #ffdde1, #ee9ca7);
+      font-family: 'Comic Sans MS', cursive;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+      animation: fadeIn 2s ease-in;
+    }
+    h1 {
+      color: red;
+    }
+    p {
+      font-size: 20px;
+      margin: 10px 0;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      background: #ff4d6d;
+      color: white;
+      cursor: pointer;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0; transform: scale(0.8);}
+      to {opacity: 1; transform: scale(1);}
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>❤️ Untuk Bungaa (Gwen) ❤️</h1>
+    <p>Kamu itu anugerah terindah dalam hidupku 🌸</p>
+    <p>Aku bersyukur punya kamu 😘</p>
+    <button onclick="ucapan()">Klik di sini 💌</button>
+    <p id="pesan"></p>
+  </div>
+
+  <script>
+    function ucapan() {
+      document.getElementById("pesan").innerHTML = "🎉 I LOVE YOU, BUNGAA ❤️";
+    }
+  </script>
+</body>
+</html>
+
